@@ -2,7 +2,7 @@
 
 A first-person underwater horror game that runs in the browser, on a phone or a computer.
 
-**This is a beta (0.1).** The main story can be played from start to finish. Expect bugs.
+**This is full release 1.0. expect a few bugs. if you find one, use the bug report.
 
 **Ages 10+.** Contains flashing and flickering lights, which may affect people with photosensitive epilepsy, plus jump scares, blood, injury and dead bodies.
 
